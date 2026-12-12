@@ -1,0 +1,16 @@
+{
+  "name": "gurukul — a shared space for learning",
+  "short_name": "gurukul",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#064C46",
+  "theme_color": "#064C46",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
