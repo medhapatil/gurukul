@@ -11,3 +11,36 @@
 .overlay{position:fixed;inset:0;background:#101E16C9;z-index:30;display:flex;align-items:center;justify-content:center;padding:20px}.dialog{width:min(100%,410px);max-height:90svh;overflow:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 20px 80px #0005}.dialog h2{font-size:1.6rem}.dialog .btn{margin-top:22px}
 
 .app[data-theme=light] .btn:not(.secondary){background:#203D32;color:#F5EBDD}
+
+/* Reviewer demo: consistent mobile spacing and native iOS date containment. */
+.reviewer{color-scheme:dark;line-height:1.45;font-size:15px;padding:24px 16px calc(32px + env(safe-area-inset-bottom))!important;min-height:100svh!important}
+.reviewer *{min-width:0}
+.reviewer-header{gap:10px!important;margin-bottom:24px!important}
+.reviewer-header img{width:44px;height:44px;flex-shrink:0}
+.reviewer-header h1{font-size:30px!important;line-height:1.1}
+.reviewer-header small{display:block;font-size:11px;color:#B9C7AE;margin-top:5px}
+.reviewer-header button{flex-shrink:0;font-size:12px!important;padding:9px 10px!important}
+.reviewer button{min-height:44px;touch-action:manipulation}
+.reviewer-roles{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px!important;margin-bottom:26px!important}
+.reviewer-roles button{padding:10px 4px!important;font-size:14px!important}
+.reviewer h2{font-family:var(--font-heading);font-size:23px;font-weight:500;line-height:1.2;margin:24px 0 12px}
+.reviewer h3{font-size:17px;font-weight:600;margin:0 0 12px}
+.reviewer p{margin:6px 0;color:#D2D9C9;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.reviewer section,.reviewer form{width:100%;max-width:100%;padding:16px!important;border-radius:14px!important}
+.reviewer section>strong{display:block;font-size:16px;line-height:1.35}
+.reviewer-section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:24px 0 12px}
+.reviewer-section-head h2{margin:0}
+.reviewer-section-head button{font-size:13px!important;padding:8px 12px!important}
+.reviewer-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-bottom:16px}
+.reviewer-days button{width:100%;padding:8px 0!important;font-size:12px!important;border-radius:8px!important}
+.reviewer-form{display:grid;gap:14px}
+.reviewer-form label{display:grid;gap:6px;font-size:13px;color:#DFC39B;width:100%;min-width:0}
+.reviewer-form input,.reviewer-form select{display:block;width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important;font-size:16px!important;min-height:46px;background:#29483A!important;border-color:#83967C!important;color:#F5EBDD!important}
+.reviewer-form input[type=date]{appearance:none;-webkit-appearance:none;min-inline-size:0;max-inline-size:100%;text-align:left}
+.reviewer-form input[type=date]::-webkit-date-and-time-value{text-align:left;min-width:0;margin:0}
+.reviewer-form p:empty{display:none}
+.reviewer .reviewer-primary{display:block;width:100%;background:#C4A47C!important;color:#142C23!important;font-weight:600!important;margin-top:12px;font-size:14px!important}
+.reviewer-form .reviewer-primary{margin-top:0}
+.reviewer input[type=checkbox]{accent-color:#C4A47C;width:18px;height:18px;vertical-align:middle;margin-right:7px}
+.reviewer footer{border-top:1px solid #435B49;padding-top:16px;line-height:1.5;color:#B9C7AE}
+@media(max-width:360px){.reviewer{padding-left:12px!important;padding-right:12px!important}.reviewer-header h1{font-size:26px!important}.reviewer-header img{width:36px;height:36px}.reviewer-header small{font-size:10px}.reviewer-days button{font-size:11px!important}}
